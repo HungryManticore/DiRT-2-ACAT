@@ -49,6 +49,9 @@ sh build.sh
 
 The output goes to `build/D2ACAT.asi`.
 
+# Special thanks
+ThirteenAG for the [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases)
+
 ## AI disclosure
 
 The plugin was made using Claude.
