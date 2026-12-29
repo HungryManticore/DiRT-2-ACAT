@@ -6,9 +6,10 @@ In the stock game, Free Race only offers the vehicle classes that belong to the 
 
 ## Installation
 
-1. Install [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) as `dinput8.dll` in the game folder (next to `dirt2_game.exe`).
-2. Copy `D2ACAT.asi` and `D2ACAT.ini` into a `scripts` folder in the game folder.
-3. Start the game. `scripts\D2ACAT.log` should contain a line starting with `Hooked class-list function at`.
+1. Install a DRM-free version of the executable.
+2. Install [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) as `dinput8.dll` in the game folder (next to `dirt2_game.exe`).
+3. Copy `D2ACAT.asi` and `D2ACAT.ini` into a `scripts` folder in the game folder.
+4. Start the game. `scripts\D2ACAT.log` should contain a line starting with `Hooked class-list function at`.
 
 To uninstall, delete the two files or set `Enabled=0` in the ini.
 
