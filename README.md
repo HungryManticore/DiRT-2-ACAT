@@ -6,7 +6,7 @@ In the stock game, Free Race only offers the vehicle classes that belong to the 
 
 ## Installation
 
-1. Install a DRM-free version of the executable.
+1. Install xliveless (the mod will not work with GfWL still active).
 2. Install [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) as `dinput8.dll` in the game folder (next to `dirt2_game.exe`).
 3. Copy `D2ACAT.asi` and `D2ACAT.ini` into a `scripts` folder in the game folder.
 4. Start the game. `scripts\D2ACAT.log` should contain a line starting with `Hooked class-list function at`.
